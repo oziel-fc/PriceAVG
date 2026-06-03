@@ -1,0 +1,20 @@
+Iniciar um container existente:
+docker start NOME OU ID
+
+Entrar no banco de dados:
+docker exec -it NOME psql -U postgres
+
+Ver banco de dados no terminal postgres:
+\l
+
+Conectar no banco de dados pelo terminal:
+\c NOMEDOBANCO
+
+Ver tabelas:
+\dt
+
+Ver tabela:
+\d TABELA
+
+Conexão do código com banco:
+BANCO://USUARIO:SENHA@HOST:PORTA/BANCO
